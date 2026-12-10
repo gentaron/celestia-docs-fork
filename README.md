@@ -1,41 +1,19 @@
-# Celestia Docs Page
+# Celestia 文書の参照版
 
-Celestia Docs is built using [Docusaurus 2](https://docusaurus.io/), a modern static website generator.
+## 対象
 
-## Installation
+Celestia の文書リポジトリのフォークです。Docusaurus 2 を使用します。上流の公開版は文書の現行内容を確認する際の参照先です。 [Celestia Docs](https://docs.celestia.org)
+
+## ローカル確認
 
 ```sh
 yarn
-```
-
-## Local Development
-
-```sh
 yarn start
-```
-
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-## Build
-
-```sh
 yarn build
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+ビルド成果物は `build/` に出力されます。
 
-## Deployment
+## 配信
 
-Using SSH:
-
-```sh
-USE_SSH=true yarn deploy
-```
-
-Not using SSH:
-
-```sh
-GIT_USER=<Your GitHub username> yarn deploy
-```
-
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+`yarn deploy` は構成済みの `gh-pages` ブランチに成果物を送信します。SSH 経由では `USE_SSH=true` を指定し、HTTPS 経由では `GIT_USER` に実行アカウントを指定します。
